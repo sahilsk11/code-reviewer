@@ -64,8 +64,8 @@ Select a workflow harness/provider or model for a run:
 ```sh
 code-review review \
   --pr-url https://github.com/owner/repo/pull/123 \
-  --harness opencode \
-  --model opencode-go/deepseek-v4-pro
+  --harness codex \
+  --model gpt-5.3-codex-spark
 ```
 
 `--mode incremental|full` is currently passed through to the workflow payload so
