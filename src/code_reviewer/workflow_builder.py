@@ -6,8 +6,8 @@ from pathlib import Path
 
 WORKFLOW_NAME = "ai-code-review"
 WORKFLOW_FILENAME = f"{WORKFLOW_NAME}.yaml"
-DEFAULT_HARNESS = "opencode"
-DEFAULT_MODEL = "opencode-go/deepseek-v4-pro"
+DEFAULT_HARNESS = "codex"
+DEFAULT_MODEL = "gpt-5.3-codex-spark"
 DEFAULT_ADDITIONAL_DIRECTORIES: tuple[str, ...] = ()
 AGENT_MAX_ATTEMPTS = 3
 BASH_NODE_IDS = (

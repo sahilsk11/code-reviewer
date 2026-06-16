@@ -34,6 +34,13 @@ def test_render_workflow_uses_configured_harness_model_and_prompt() -> None:
     assert "      - prepare_worktree\n      - publish_review" in workflow
 
 
+def test_default_workflow_uses_codex_spark() -> None:
+    workflow = render_workflow(WorkflowConfig())
+
+    assert "provider: codex" in workflow
+    assert "model: gpt-5.3-codex-spark" in workflow
+
+
 def test_write_workflow_creates_parent_directory(tmp_path: Path) -> None:
     destination = tmp_path / ".archon" / "workflows" / "review.yaml"
 
